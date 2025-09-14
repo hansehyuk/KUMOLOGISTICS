@@ -254,7 +254,7 @@ def app():
         logo_col, header_col = st.columns([1, 6])
         
         with logo_col:
-            st.image("logo.png", width=55)
+            st.image("logo2.png", width=55)
         
         with header_col:
             st.subheader("Korea - Indonesia, Jakarta 수출 컨테이너 분석")
@@ -632,6 +632,7 @@ def app():
 if __name__ == "__main__":
 
     app()
+
 
 
 
