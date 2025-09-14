@@ -12,7 +12,7 @@ import os
 # =======================================
 # 인증 ID 목록
 # =======================================
-ALLOWED_IDS = ['kimdonghyun', 'taewoong']
+ALLOWED_IDS = ['kimdonghyun', 'taewoong', 'hansehyuk']
 
 # =======================================
 # 세션 상태 기본값
@@ -632,5 +632,6 @@ def app():
 if __name__ == "__main__":
 
     app()
+
 
 
