@@ -33,7 +33,7 @@ def show_login():
     logo_col, header_col = st.columns([1, 7])
     
     with logo_col:
-        st.image("logo.png", width=65)
+        st.image("logo2.png", width=65)
     
     with header_col:
         st.subheader("Korea - Jakara Container Export Data Analysis")
@@ -81,7 +81,7 @@ def show_login():
     st.markdown("")
     st.markdown(
         "<p style='text-align: center; font-size: 12px; color: gray;'>"
-        "© 2025 Created by KUMO Logistics | Contact : main@kologis.co.kr"
+        "© 2025 Created by Han Se Hyuk"
         "</p>",
         unsafe_allow_html=True
     )
@@ -391,7 +391,7 @@ def app():
                 st.warning(f"{company_label}를 선택해 주세요.")
         
         st.markdown(
-            "<div style='font-size:11px; text-align:center; color:gray;'>ⓒ 2025 KUMO Logistics</div>",
+            "<div style='font-size:11px; text-align:center; color:gray;'>ⓒ 2025 Han Se Hyuk</div>",
             unsafe_allow_html=True
         )
     # 전체 분석 결과 표시
@@ -632,4 +632,5 @@ def app():
 if __name__ == "__main__":
 
     app()
+
 
